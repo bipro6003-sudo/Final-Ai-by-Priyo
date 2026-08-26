@@ -1,0 +1,8 @@
+<resources>
+    <color name="pc_white">#FFFFFF</color>
+    <color name="pc_bg">#F8F9FB</color>
+    <color name="pc_text">#202124</color>
+    <color name="pc_muted">#6F737A</color>
+    <color name="pc_border">#8B8F96</color>
+    <color name="pc_accent">#202124</color>
+</resources>
